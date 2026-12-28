@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: transformez
-  version: "1.0.2"
+  version: "1.1.0"
   python_min: "3.12"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: cb4e431548e011f436618a937c5f9f13bd62ebc3c6ae3c251cf15f9f92f666c9
+  sha256: 20c3ef95a0755071a20a64d1c7d27890a0edcff002cc2909433e7e942db9343d
 
 build:
   number: 0
